@@ -219,7 +219,23 @@ const RESOURCES = [
         description: "A practical field guide to working with AI tools day-to-day — prompts, workflows, and mental models for getting real output instead of generic answers.",
         ctaText: "Get Book →",
         ctaLink: "https://app.box.com/s/qluhjskz4smsz0158nij9qmz4a28al6d"
-    }
+    },
+
+      {
+        id: "continous-improvement",
+        title: "Continous Improvement",
+        icon: "icon-book",
+        tag: "Playbook",
+        tagClass: "soon",
+        img: "assets/T2M.jpeg",
+        rot: "rot--5",
+        priceLabel: "Free",
+        priceSticker: "Free",
+        stickerStyle: "background:var(--accent3);color:#0c1a15;",
+        description: "A discourse guide on using SWOT framework for continous improvement.",
+        ctaText: "Get Guide →",
+        ctaLink: "https://app.box.com/s/lz0ucj2iqqshbu8gg10p8g9n8qubzjzv"
+}
 ];
 
 /*
