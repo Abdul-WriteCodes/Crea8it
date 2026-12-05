@@ -45,3 +45,5 @@
   .nh-note{left:-24%;bottom:-16px;font-size:clamp(.52rem,2.6vw,.85rem);padding:8px 10px;box-shadow:3px 3px 0 #291309}
   .nh-star{top:-14px;right:-2px;font-size:2.2rem}
 }
+/* Landing page: no logo, so keep the nav links (desktop) / menu button (mobile) on the right */
+.nav-wrapper.nav-no-logo{justify-content:flex-end}
