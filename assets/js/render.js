@@ -49,15 +49,19 @@
     }
 
     function navHTML() {
+        // Landing page only: the hero carries the brand, so the top-left logo is omitted there.
+        var noLogo = pageKey() === "index";
+        var logo = noLogo ? "" :
+              '<a href="/" class="logo-block" style="text-decoration:none;cursor:pointer;">' +
+                '<div class="logo">Crea8it Studio</div><div class="logo-sub"></div></a>';
         var links = NAV.map(function (n) {
             var cls = isActive(n[0]) ? ' class="active" aria-current="page"' : "";
             return '<a href="' + n[0] + '"' + cls + '>' + n[1] +
                    '<svg class="icon icon-trail"><use href="#' + n[2] + '"/></svg></a>';
         }).join("");
         return '<nav aria-label="Main">' +
-            '<div class="container nav-wrapper">' +
-              '<a href="/" class="logo-block" style="text-decoration:none;cursor:pointer;">' +
-                '<div class="logo">Crea8it Studio</div><div class="logo-sub"></div></a>' +
+            '<div class="container nav-wrapper' + (noLogo ? ' nav-no-logo' : '') + '">' +
+              logo +
               '<button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">' +
                 '<span></span><span></span><span></span></button>' +
               '<div class="nav-links" id="nav-links">' + links +
