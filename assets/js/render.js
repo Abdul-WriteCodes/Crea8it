@@ -13,6 +13,7 @@
     // [href, label, icon]  — items with a #hash are never marked "active"
     var NAV = [
         ["/",                        "Home",           "icon-home"],
+        ["about.html",               "About",          "icon-pin"],
         ["programs.html",            "Programs",       "icon-rocket"],
         ["resources.html",           "Resources",      "icon-book-open"],
         ["sponsors.html",            "Sponsors",       "icon-toolbox"],
@@ -24,7 +25,7 @@
     // Switch to branded email/social accounts once they are operational.
     var SUPPORT_EMAIL = "Crea8it@gmail.com";
     var FOOTER = [
-        ["Explore", [["programs.html","Programs"],["resources.html","Resources"],["impact.html","Impact"],["sponsors.html","Sponsors & Partners"]]],
+        ["Explore", [["about.html","About Us"],["programs.html","Programs"],["resources.html","Resources"],["impact.html","Impact"],["sponsors.html","Sponsors & Partners"]]],
         ["Get Involved", [["run-a-cohort.html","Run a Cohort"],["sponsors.html#become-a-partner","Become a Sponsor"],["sponsors.html#become-a-partner","Partner With Us"]]],
         ["Community & Support", [[LAB_URL,"Crea8it Lab",true],[COMMUNITY,"Join Community",true],["mailto:"+SUPPORT_EMAIL+"?subject=Crea8it%20Support%20Enquiry","Contact Support"]]],
         ["Legal & Help", [["faqs.html","FAQs"],["terms.html","Terms of Service"],["privacy.html","Privacy & Cookies"],["organisation-terms.html","Organisation Terms"]]]
