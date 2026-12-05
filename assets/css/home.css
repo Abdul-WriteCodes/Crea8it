@@ -55,3 +55,19 @@
   .nh-hero .nh-actions .nh-btn{width:auto;flex:1 1 auto;min-width:0;padding:13px 10px;gap:6px;font-size:.84rem;white-space:nowrap}
 }
 
+/* Hero value props: three icon badges with captions (replaces the tick list) */
+.nh-checks.nh-feats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;max-width:560px;margin-top:34px;text-align:center}
+.nh-checks.nh-feats li{margin:0}
+.nh-checks.nh-feats li:before{content:none;margin:0}
+.nh-ico{display:grid;place-items:center;width:78px;height:78px;margin:0 auto 14px;border-radius:50%;background:#1d150e;border:2px solid #e9dcc3;color:#f3e8d2;box-shadow:5px 5px 0 #0c0805;transition:transform .15s}
+.nh-feats li:hover .nh-ico{transform:translateY(-2px)}
+.nh-ico svg{width:42px;height:42px;display:block}
+.nh-ico .dot{fill:var(--accent);stroke:none}
+.nh-feat-t{display:block;font-weight:700;font-size:.9rem;line-height:1.35;color:#f0e4cc}
+@media(max-width:520px){
+  .nh-checks.nh-feats{gap:10px;margin-top:28px}
+  .nh-ico{width:62px;height:62px;margin-bottom:10px;box-shadow:4px 4px 0 #0c0805}
+  .nh-ico svg{width:37px;height:37px}
+  .nh-feat-t{font-size:.76rem;line-height:1.3}
+}
+
