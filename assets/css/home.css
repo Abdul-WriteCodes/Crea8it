@@ -47,3 +47,11 @@
 }
 /* Landing page: no logo, so keep the nav links (desktop) / menu button (mobile) on the right */
 .nav-wrapper.nav-no-logo{justify-content:flex-end}
+/* Mobile hero: keep the two CTAs (Explore Programs / About Us) on one row.
+   The generic <=520px rule stacks every .nh-actions with full-width buttons; this overrides it for the
+   hero only (.nh-cta on About keeps the stacked layout). Buttons size to their text and share the row. */
+@media(max-width:520px){
+  .nh-hero .nh-actions{flex-direction:row;flex-wrap:nowrap;align-items:stretch;gap:10px}
+  .nh-hero .nh-actions .nh-btn{width:auto;flex:1 1 auto;min-width:0;padding:13px 10px;gap:6px;font-size:.84rem;white-space:nowrap}
+}
+
