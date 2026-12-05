@@ -466,6 +466,9 @@ nav{
 /* Programs page: straight cards (homepage keeps the scrapbook tilt) */
 .programs-full-grid .card[class*="rot--"]{ transform:none; }
 .programs-full-grid .card[class*="rot--"]:hover{ transform:translateY(-6px) scale(1.015); }
+/* Resources page: straight cards too (homepage keeps the scrapbook tilt) */
+.resources-full-grid .card[class*="rot--"]{ transform:none; }
+.resources-full-grid .card[class*="rot--"]:hover{ transform:translateY(-6px) scale(1.015); }
 
 /* ── playbooks ── */
 
