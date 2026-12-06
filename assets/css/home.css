@@ -21,6 +21,10 @@
 @media(max-width:1050px){.nh-photo .flip-inner{height:320px}}
 @media(max-width:760px){.nh-photo .flip-inner{height:250px}}
 
+/* Permanent Marker draws '&' like a '+', so the ampersand alone is set in Inter.
+   <em> (not <span>) so the h1 span rules (display:block, first/last-child colour) don't apply. */
+.nh-hero h1 .nh-amp{font-family:'Inter',sans-serif;font-style:normal;font-weight:800;letter-spacing:0;font-size:.82em;margin-left:.08em}
+
 /* --- mobile hero: keep the desktop composition (headline left, tilted polaroid right) ---
    Root cause of the old behaviour: at <=760px .nh-hero-grid collapsed to one column, so the
    polaroid (.nh-hero-art) landed after the checklist, below the fold.
@@ -98,4 +102,4 @@ nav.nav-compact{position:absolute;top:0;left:0;right:0;padding:12px 0;border-bot
   nav.nav-compact{position:sticky;left:auto;right:auto;height:60px;padding:8px 0;margin-bottom:-60px;pointer-events:none}
   nav.nav-compact .nav-toggle{pointer-events:auto;background:rgba(23,16,9,.82);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
   nav.nav-compact .nav-links{pointer-events:auto}
-   }
+}
