@@ -28,7 +28,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Permanent+Marker&family=Space+Mono:wght@400;700&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
-<link rel="stylesheet" href="assets/css/crea8it.css?v=6">
+<link rel="stylesheet" href="assets/css/crea8it.css?v=7">
 
 <style>
 /* Registration form — page-specific styles (kept here so crea8it.css stays untouched) */
@@ -265,7 +265,7 @@ Complete the short form below to register your interest in your chosen programme
 
 <div id="site-footer"></div>
 
-<script src="assets/js/site-data.js?v=3"></script>
+<script src="assets/js/site-data.js?v=5"></script>
 <script src="assets/js/render.js?v=4"></script>
 <script>
 (function () {
@@ -290,15 +290,18 @@ Complete the short form below to register your interest in your chosen programme
     // 1. Fill the dropdown from PROGRAMS (add a program in site-data.js and it appears here)
     var opts = '<option value="">Select a program…</option>';
     PROGRAMS.forEach(function (p) {
+        if (p.enrol === "proposal") return; // organisation programs are by proposal, not individual registration
         opts += '<option value="' + esc(p.id) + '">' + esc(p.title) + '</option>';
     });
     selProgram.innerHTML = opts;
 
     // 2. Pre-select from ?program=... in the URL
     var wanted = new URLSearchParams(window.location.search).get("program");
-    if (wanted && PROGRAMS.some(function (p) { return p.id === wanted; })) {
-        selProgram.value = wanted;
-    }
+    // accept old ids (aliases) so previously shared links still pre-select the right program
+    var match = wanted && PROGRAMS.filter(function (p) {
+        return p.enrol !== "proposal" && (p.id === wanted || (p.aliases || []).indexOf(wanted) !== -1);
+    })[0];
+    if (match) { selProgram.value = match.id; }
 
     function getProgram(id) {
         return PROGRAMS.filter(function (p) { return p.id === id; })[0] || null;

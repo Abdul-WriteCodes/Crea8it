@@ -29,7 +29,7 @@
 
 <link href="https://fonts.googleapis.com/css2?family=Permanent+Marker&family=Space+Mono:wght@400;700&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
-<link rel="stylesheet" href="assets/css/crea8it.css?v=6">
+<link rel="stylesheet" href="assets/css/crea8it.css?v=7">
 </head>
 <body>
 
@@ -113,6 +113,8 @@ Every program here is run the we believe skils, products, systems & people shoul
 <section id="program-shelf" class="section" style="padding-top:40px;">
 <div class="container">
 
+<div class="pf-bar"><span class="pf-label">Browse programs for</span><div class="pf-chips" id="program-filters" role="group" aria-label="Filter programs by audience"></div></div>
+
 <div class="grid programs-full-grid" id="programs-full"></div>
 
 </div>
@@ -120,10 +122,11 @@ Every program here is run the we believe skils, products, systems & people shoul
 
 <div id="site-footer"></div>
 
-<script src="assets/js/site-data.js?v=2"></script>
-<script src="assets/js/render.js?v=4"></script>
+<script src="assets/js/site-data.js?v=5"></script>
+<script src="assets/js/render.js?v=9"></script>
 <script>
     renderPrograms('programs-full');
+    initProgramFilter('program-filters', 'programs-full');
     initFlipPolaroid('programsPolaroid', 'programsCaption', ['🧩Start Now. Not Later', 'Build Fast, Build Wise.']);
 </script>
 
