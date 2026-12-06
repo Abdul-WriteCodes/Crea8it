@@ -27,11 +27,11 @@
    Fix: dissolve .nh-hero-copy with display:contents so its children join the hero grid, then
    place the headline and the polaroid side by side in the same row. No HTML changes needed. */
 @media(max-width:760px){
-  .nh-hero-grid{grid-template-columns:auto minmax(0,1fr);column-gap:4%;row-gap:0;align-items:start}
+  .nh-hero-grid{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);column-gap:4%;row-gap:0;align-items:start}
   .nh-hero-copy{display:contents}
   .nh-hero-copy>*{grid-column:1/-1}
   .nh-kicker{grid-row:1;justify-self:start}
-  .nh-hero h1{grid-column:1;grid-row:2;align-self:center;margin-bottom:26px;font-size:clamp(3rem,13.5vw,6rem)}
+  .nh-hero h1{grid-column:1;grid-row:2;align-self:center;margin-bottom:26px;font-size:clamp(1.9rem,8.5vw,4.2rem);min-width:0}
   .nh-hero-art{grid-column:2;grid-row:2;align-self:center;min-height:0;margin:0 0 22px;display:block;max-width:230px;justify-self:center;width:100%}
   .nh-hero-copy>p:not(.nh-wa){grid-row:3}
   .nh-actions{grid-row:4}
