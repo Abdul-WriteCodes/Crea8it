@@ -13,6 +13,7 @@
 const PROGRAMS = [
     {
         id: "career-acceleration",
+        for: ["learners"],
         title: "Break into Tech",
         icon: "icon-mic",
         tag: "Active",
@@ -29,6 +30,7 @@ const PROGRAMS = [
     },
         {
         id: "data-analysis",
+        for: ["learners"],
         title: "Quant + Qual Analysis",
         icon: "icon-toolbox",
         tag: "Active",
@@ -45,6 +47,7 @@ const PROGRAMS = [
     },
     {
         id: "research-data-analysis",
+        for: ["learners"],
         title: "Research and Data Analysis",
         icon: "icon-flask",
         tag: "Active",
@@ -61,6 +64,7 @@ const PROGRAMS = [
     },
     {
         id: "research-technical-writing",
+        for: ["learners"],
         title: "Technical Writing",
         icon: "icon-book",
         tag: "Active",
@@ -77,6 +81,7 @@ const PROGRAMS = [
     },
      {
         id: "natural-language-processing",
+        for: ["learners"],
         title: "Natural Language Processing",
         icon: "icon-adapt",
         tag: "Active",
@@ -93,6 +98,7 @@ const PROGRAMS = [
     },
     {
         id: "applied-machine-learning",
+        for: ["learners"],
         title: "Applied Machine Learning",
         icon: "icon-gear",
         tag: "Active",
@@ -109,6 +115,7 @@ const PROGRAMS = [
     },
     {
         id: "data-science",
+        for: ["learners"],
         title: "Data Science",
         icon: "icon-toolbox",
         tag: "Active",
@@ -125,6 +132,7 @@ const PROGRAMS = [
     },
     {
         id: "business-intelligence",
+        for: ["learners"],
         title: "Business Intelligence",
         icon: "icon-toolbox",
         tag: "Active",
@@ -141,6 +149,7 @@ const PROGRAMS = [
     },
     {
         id: "software-design-development",
+        for: ["learners"],
         title: "Software Design and Development",
         icon: "icon-terminal",
         tag: "Active",
@@ -156,7 +165,9 @@ const PROGRAMS = [
         whatsappLink: "https://wa.me/2348096506034?text=Hi%20Abdul%2C%20I%27m%20interested%20in%20the%20Software%20Design%20and%20Development%20program%20-%20saw%20it%20on%20Crea8it.%20Can%20you%20tell%20me%20more%3F"
     },
     {
-        id: "build-in-public",
+        id: "applied-ai-productivity",
+        aliases: ["build-in-public"],
+        for: ["builders", "organisations"],
         title: "Applied AI and Productivity",
         icon: null,
         tag: "Active",
@@ -167,12 +178,14 @@ const PROGRAMS = [
         audience: "Four(4) Weeks, 12 Live Sessions, 4 Tasks and 1 Capstone Project.", // DRAFT: edit to match the real program
         covers: ["AI Foundation & Prompt Mastery", "AI Tools Mastery & Application", "AI Workflow & Integration", "AI Skills Monetisation & Distribution"],
         priceLabel: "--",
-        ctaText: "Join Challenge →",
-        ctaLink: "register.html?program=build-in-public",
-        whatsappLink: "https://wa.me/2348096506034?text=Hi%20Abdul%2C%20I%27d%20like%20to%20join%20the%20Build%20in%20Public%20Challenge%20-%20saw%20it%20on%20Crea8it."
+        ctaText: "Register →",
+        ctaLink: "register.html?program=applied-ai-productivity",
+        proposalLink: "https://wa.me/2348096506034?text=Hi%20Abdul%2C%20I%27d%20like%20a%20proposal%20to%20run%20the%20Applied%20AI%20and%20Productivity%20program%20for%20my%20team%20-%20saw%20it%20on%20Crea8it.",
+        whatsappLink: "https://wa.me/2348096506034?text=Hi%20Abdul%2C%20I%27d%20like%20to%20join%20the%20Applied%20AI%20and%20Productivity%20program%20-%20saw%20it%20on%20Crea8it."
     },
     {
         id: "zero-to-one",
+        for: ["builders"],
         title: "Zero to 1",
         icon: "icon-flask",
         tag: "Active",
@@ -186,6 +199,58 @@ const PROGRAMS = [
         ctaText: "Register →",
         ctaLink: "register.html?program=zero-to-one",
         whatsappLink: "https://wa.me/2348096506034?text=Hi%20Abdul%2C%20I%27d%20like%20to%20join%20the%20Zero%20to%201%20lab%20program-%20saw%20it%20on%20Crea8it."
+    },
+    {
+        id: "business-market-development",
+        for: ["builders", "organisations"],
+        title: "Business and Market Development",
+        icon: "icon-toolbox",
+        tag: "Active",
+        tagClass: "open",
+        img: "assets/prog-market.svg", // DRAFT placeholder poster - replace with your own
+        rot: "rot--1",
+        description: "A practical program for finding, reaching and winning customers — from market research and positioning to sales, partnerships and a growth plan you can act on.",
+        audience: "Six(6) Weeks, 18 Live Sessions, 6 Tasks & 1 Capstone Project.", // DRAFT: edit to match the real program
+        covers: ["Market Research & Customer Discovery", "Positioning, Pricing & Value Proposition", "Sales, Partnerships & Distribution", "Growth Strategy & Business Development Plan"],
+        priceLabel: "--",
+        ctaText: "Register →",
+        ctaLink: "register.html?program=business-market-development",
+        proposalLink: "https://wa.me/2348096506034?text=Hi%20Abdul%2C%20I%27d%20like%20a%20proposal%20to%20run%20the%20Business%20and%20Market%20Development%20program%20for%20my%20team%20-%20saw%20it%20on%20Crea8it.",
+        whatsappLink: "https://wa.me/2348096506034?text=Hi%20Abdul%2C%20I%27d%20like%20to%20join%20the%20Business%20and%20Market%20Development%20program%20-%20saw%20it%20on%20Crea8it."
+    },
+    {
+        id: "corporate-culture-development",
+        for: ["organisations"],
+        enrol: "proposal", // organisations request a proposal instead of using the individual register form
+        title: "Corporate Culture Development",
+        icon: "icon-gear",
+        tag: "For Teams",
+        tagClass: "open",
+        img: "assets/prog-culture.svg", // DRAFT placeholder poster - replace with your own
+        rot: "rot--2",
+        description: "A facilitated program that helps organisations define, build and sustain a healthy, high-performing culture — from shared values and ways of working to feedback habits that stick.",
+        audience: "Tailored to your team — typically 4 weeks of facilitated sessions.", // DRAFT: edit to match the real program
+        covers: ["Culture Assessment & Diagnosis", "Values, Behaviours & Ways of Working", "Feedback, Communication & Collaboration", "Culture Rollout & Sustainability Plan"],
+        priceLabel: "Custom",
+        ctaText: "Request a Proposal →",
+        ctaLink: "https://wa.me/2348096506034?text=Hi%20Abdul%2C%20I%27d%20like%20a%20proposal%20for%20the%20Corporate%20Culture%20Development%20program%20for%20my%20organisation%20-%20saw%20it%20on%20Crea8it."
+    },
+    {
+        id: "strategic-leadership",
+        for: ["organisations"],
+        enrol: "proposal",
+        title: "Strategic Leadership",
+        icon: "icon-trophy",
+        tag: "For Teams",
+        tagClass: "open",
+        img: "assets/prog-leadership.svg", // DRAFT placeholder poster - replace with your own
+        rot: "rot--3",
+        description: "A leadership program for managers and executives on setting direction, making sound decisions, aligning teams and leading change through to results.",
+        audience: "Tailored to your team — typically 6 weeks of facilitated sessions.", // DRAFT: edit to match the real program
+        covers: ["Strategic Thinking & Decision-Making", "Leading Teams & Managing Performance", "Change Leadership & Stakeholder Alignment", "Execution, Accountability & Measuring Results"],
+        priceLabel: "Custom",
+        ctaText: "Request a Proposal →",
+        ctaLink: "https://wa.me/2348096506034?text=Hi%20Abdul%2C%20I%27d%20like%20a%20proposal%20for%20the%20Strategic%20Leadership%20program%20for%20my%20organisation%20-%20saw%20it%20on%20Crea8it."
     }
 ];
 

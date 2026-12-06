@@ -157,14 +157,19 @@ function programDetailsHTML(p) {
 function programCardHTML(p) {
     const iconSpan = p.icon ? `<svg class="icon icon-lead"><use href="#${p.icon}"/></svg>` : "";
     const priceInner = p.priceLabel || "Coming Soon";
+    const groups = p.for || [];
+    const labels = { learners: "Learners", builders: "Builders", organisations: "Organisations" };
+    const forLabel = groups.map(g => labels[g] || g).join(" · ");
+    const alt = (p.proposalLink && groups.indexOf("organisations") !== -1)
+        ? `<a class="card-alt" href="${p.proposalLink}" target="_blank" rel="noopener">Training a team? Request a proposal →</a>` : "";
     return `
-<div class="card index-card tilt-card ${p.rot || ""}">
+<div class="card index-card tilt-card ${p.rot || ""}" data-for="${groups.join(" ")}">
     <div class="pin"></div>
     <div class="card-photo">
         <img src="${p.img}" alt="${p.title}">
     </div>
     <div class="card-body">
-        <span class="card-tag ${p.tagClass}">${iconSpan}${p.tag}</span>
+        <div class="card-meta"><span class="card-tag ${p.tagClass}">${iconSpan}${p.tag}</span>${forLabel ? `<span class="card-for">${forLabel}</span>` : ""}</div>
         <h3>${p.title}</h3>
         <p>${p.description}</p>
         ${programDetailsHTML(p)}
@@ -172,6 +177,7 @@ function programCardHTML(p) {
             <div class="price program-price">${priceInner}</div>
             <a href="${p.ctaLink}" class="btn-buy" target="_blank" rel="noopener">${p.ctaText}</a>
         </div>
+        ${alt}
     </div>
 </div>`;
 }
@@ -218,6 +224,34 @@ function renderList(containerId, items, cardFn, limit) {
 
 function renderPrograms(containerId, limit) {
     renderList(containerId, PROGRAMS, programCardHTML, limit);
+}
+
+// Audience filter for the programs page: chips (All / Learners / Builders / Organisations) + #hash deep links
+function initProgramFilter(chipsId, gridId) {
+    const chipsEl = document.getElementById(chipsId), grid = document.getElementById(gridId);
+    if (!chipsEl || !grid) return;
+    const groups = [["all", "All"], ["learners", "Learners"], ["builders", "Builders"], ["organisations", "Organisations"]];
+    const cards = [].slice.call(grid.children);
+    const count = key => key === "all" ? cards.length
+        : cards.filter(c => (c.getAttribute("data-for") || "").split(" ").indexOf(key) !== -1).length;
+    chipsEl.innerHTML = groups.map(g =>
+        `<button type="button" class="pf-chip" data-key="${g[0]}" aria-pressed="false">${g[1]} <span>${count(g[0])}</span></button>`).join("");
+    const chips = [].slice.call(chipsEl.querySelectorAll(".pf-chip"));
+    function apply(key, updateHash) {
+        if (!groups.some(g => g[0] === key)) key = "all";
+        chips.forEach(c => c.setAttribute("aria-pressed", c.getAttribute("data-key") === key ? "true" : "false"));
+        cards.forEach(c => {
+            const show = key === "all" || (c.getAttribute("data-for") || "").split(" ").indexOf(key) !== -1;
+            c.hidden = !show;
+        });
+        if (updateHash) {
+            if (key === "all") history.replaceState(null, "", location.pathname + location.search);
+            else history.replaceState(null, "", "#" + key);
+        }
+    }
+    chips.forEach(c => c.addEventListener("click", () => apply(c.getAttribute("data-key"), true)));
+    window.addEventListener("hashchange", () => apply(location.hash.slice(1), false));
+    apply(location.hash.slice(1), false);
 }
 
 function renderResources(containerId, limit) {
