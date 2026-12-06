@@ -267,7 +267,7 @@ const RESOURCES = [
         priceSticker: "₦5,000",
         stickerStyle: "",
         description: "A comprehensive guide for AI career launch. Over 10 downloads 📥 and counting · 20% of active readers 🧑‍🏫 have successfully broken into AI 🚀 · No CS degree is not a barrier · real steps and tested strategies 🧩.",
-        ctaText: "Get Book →",
+        ctaText: "Buy Book →",
         ctaLink: "https://flutterwave.com/pay/uuzhcwanejde?dl=1"
     },
     {
@@ -282,7 +282,7 @@ const RESOURCES = [
         priceSticker: "Free",
         stickerStyle: "background:var(--accent3);color:#0c1a15;",
         description: "A practical field guide to working with AI tools day-to-day — prompts, workflows, and mental models for getting real output instead of generic answers.",
-        ctaText: "Get Book →",
+        ctaText: "Read Book →",
         ctaLink: "https://app.box.com/s/qluhjskz4smsz0158nij9qmz4a28al6d"
     },
 
@@ -298,7 +298,7 @@ const RESOURCES = [
         priceSticker: "Free",
         stickerStyle: "background:var(--accent3);color:#0c1a15;",
         description: "A discourse guide on using SWOT framework for continous improvement.",
-        ctaText: "Get Guide →",
+        ctaText: "Read Guide →",
         ctaLink: "https://app.box.com/s/lz0ucj2iqqshbu8gg10p8g9n8qubzjzv"
 }
 ];
