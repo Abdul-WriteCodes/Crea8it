@@ -59,7 +59,7 @@
             return '<a href="' + n[0] + '"' + cls + '>' + n[1] +
                    '<svg class="icon icon-trail"><use href="#' + n[2] + '"/></svg></a>';
         }).join("");
-        return '<nav aria-label="Main">' +
+        return '<nav aria-label="Main"' + (noLogo ? ' class="nav-compact"' : '') + '>' +
             '<div class="container nav-wrapper' + (noLogo ? ' nav-no-logo' : '') + '">' +
               logo +
               '<button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">' +
