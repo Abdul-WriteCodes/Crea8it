@@ -243,6 +243,7 @@ function initProgramFilter(chipsId, gridId) {
         cards.forEach(c => {
             const show = key === "all" || (c.getAttribute("data-for") || "").split(" ").indexOf(key) !== -1;
             c.hidden = !show;
+            c.style.display = show ? "" : "none"; // inline too, so filtering never depends on the stylesheet's .card display rule
         });
         if (updateHash) {
             if (key === "all") history.replaceState(null, "", location.pathname + location.search);
