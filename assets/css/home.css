@@ -31,21 +31,23 @@
    Fix: dissolve .nh-hero-copy with display:contents so its children join the hero grid, then
    place the headline and the polaroid side by side in the same row. No HTML changes needed. */
 @media(max-width:760px){
-  .nh-hero-grid{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);column-gap:4%;row-gap:0;align-items:start}
+  .nh-hero-grid{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);column-gap:3%;row-gap:0;align-items:start}
   .nh-hero-copy{display:contents}
   .nh-hero-copy>*{grid-column:1/-1}
-  .nh-kicker{grid-row:1;justify-self:start}
-  .nh-hero h1{grid-column:1;grid-row:2;align-self:center;margin-bottom:26px;font-size:clamp(1.7rem,7vw,3.6rem);min-width:0}
-  .nh-hero-art{grid-column:2;grid-row:2;align-self:center;min-height:0;margin:0 0 22px;display:block;max-width:230px;justify-self:center;width:100%}
+  .nh-kicker{grid-row:1;justify-self:start;margin-bottom:16px}
+  .nh-hero h1{grid-column:1;grid-row:2;align-self:start;margin:4px 0 26px;font-size:clamp(1.3rem,8.2vw,3.8rem);min-width:0}
+  .nh-hero h1 span{white-space:nowrap}
+  @media(max-width:340px){.nh-hero h1{font-size:7.5vw}}
+  .nh-hero-art{grid-column:2;grid-row:2;align-self:start;min-height:0;margin:8px 3% 26px 0;display:block;max-width:230px;justify-self:end;width:100%}
   .nh-hero-copy>p:not(.nh-wa){grid-row:3}
   .nh-actions{grid-row:4}
   .nh-hero-copy>p.nh-wa{grid-row:5}
 
   .nh-photo{width:100%;border-width:7px;padding-bottom:24px;transform:rotate(4deg);box-shadow:6px 8px 0 #100c08}
-  .nh-photo .flip-inner{height:auto;aspect-ratio:4/5}
+  .nh-photo .flip-inner{height:auto;aspect-ratio:1/1.08}
   .nh-photo span{display:none} /* caption is unreadable at this size and sits under the yellow note */
   .nh-tape{top:-14px;left:28%;width:58px;height:20px}
-  .nh-note{left:-24%;bottom:-16px;font-size:clamp(.52rem,2.6vw,.85rem);padding:8px 10px;box-shadow:3px 3px 0 #291309}
+  .nh-note{left:auto;width:max-content;right:calc(100% + 4vw);bottom:-2px;font-size:clamp(.52rem,2.6vw,.85rem);padding:8px 10px;box-shadow:3px 3px 0 #291309}
   .nh-star{top:-14px;right:-2px;font-size:2.2rem}
 }
 /* Landing page: no logo, so keep the nav links (desktop) / menu button (mobile) on the right */
@@ -102,4 +104,4 @@ nav.nav-compact{position:absolute;top:0;left:0;right:0;padding:12px 0;border-bot
   nav.nav-compact{position:sticky;left:auto;right:auto;height:60px;padding:8px 0;margin-bottom:-60px;pointer-events:none}
   nav.nav-compact .nav-toggle{pointer-events:auto;background:rgba(23,16,9,.82);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
   nav.nav-compact .nav-links{pointer-events:auto}
-}
+                                                                                                                                                                                                 }
