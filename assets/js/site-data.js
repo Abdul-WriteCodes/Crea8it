@@ -308,7 +308,7 @@ const RESOURCES = [
         icon: "icon-book",
         tag: "Playbook",
         tagClass: "soon",
-        img: "assets/SWOT.jpg",
+        img: "assets/sas.jpg",
         rot: "rot--5",
         priceLabel: "Free",
         priceSticker: "Free",
