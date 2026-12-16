@@ -21,7 +21,7 @@ const PROGRAMS = [
         img: "assets/Brk2tech.jpeg",
         rot: "rot--1",
         description: "A career launch program for ambitious tech career aspirants ready to break into tech, learn valuable AI-era skills and access real opportunities.",
-        audience: "Three(3) weeks, 9 Live Sessions, and 3 Task Assessments.", // DRAFT: edit to match the real program
+        audience: "Three(3) Modules, 9 Live Sessions, and 3 Task Assessments.", // DRAFT: edit to match the real program
         covers: ["Tech Ecosystem Breakdown", "Tech Career Direction & Specialisation Discovery", "Digital, AI & Professional Skills Development", "Personalised Tech Entry Roadmap & Positioning Strategy"],
         priceLabel: "Free",
         ctaText: "Register →",
@@ -38,7 +38,7 @@ const PROGRAMS = [
         img: "assets/Q&Q.jpeg",
         rot: "rot--4",
         description: "A hands-on program for turning raw, messy data into insights that actually inform decisions — cleaning, running the right statistical tests, and presenting findings that hold up.",
-        audience: "Six(6) Weeks, 18 Live Sessions, 6 Tasks Assessments + 1 Capstone Project.", // DRAFT: edit to match the real program
+        audience: "Six(6) Modules, 18 Live Sessions, 6 Tasks Assessments + 1 Capstone Project.", // DRAFT: edit to match the real program
         covers: ["Quantitative Data Analysis Mastery", "Qualitative Data Analysis Mastery", "Research Data Management", "Skill Monetisation & Distribution"],
         priceLabel: "--", // TODO: add price
         ctaText: "Register →",
@@ -55,7 +55,7 @@ const PROGRAMS = [
         img: "assets/R&D.jpeg",
         rot: "rot--5",
         description: "A hands-on program covering the full research pipeline — from framing the right question and designing the study, to collecting, cleaning, and analyzing the data that answers it.",
-        audience: "Six(6) Weeks, 18 Live Sessions, 6 Tasks Assessmemts and 1 Capstone Project.", // DRAFT: edit to match the real program
+        audience: "Six(6) Modules, 18 Live Sessions, 6 Tasks Assessmemts and 1 Capstone Project.", // DRAFT: edit to match the real program
         covers: ["Level 7 Writing Skill for Research & Custom Essay", "Advanced Data Analysis with Statistical Software", "End-to-End Research Methodology", "Research Skill Monetisation & Distribution"],
         priceLabel: "--", // TODO: add price
         ctaText: "Register →",
@@ -72,7 +72,7 @@ const PROGRAMS = [
         img: "assets/Techwrite.jpeg",
         rot: "rot--6",
         description: "A hands-on program for developing and monetizing Technical and business writing skills.",
-        audience: "Four(4) Weeks, 12 Live Sessions, 4 Tasks & 1 Capstone Project.", // DRAFT: edit to match the real program
+        audience: "Four(4) Modules, 12 Live Sessions, 4 Tasks & 1 Capstone Project.", // DRAFT: edit to match the real program
         covers: ["Technical & Business Writing Foundations", "Information Architecture & Documentation", "Information Mapping & Source Evaluation", "Technical Writing Portfolio Development & Monetization"],
         priceLabel: "--", // TODO: add price
         ctaText: "Register →",
@@ -89,7 +89,7 @@ const PROGRAMS = [
         img: "assets/prog-nlp.jpeg",
         rot: "rot--1",
         description: "A hands-on program for teaching machines to understand human language — from text preprocessing and classical techniques to transformers and building real LLM-powered applications.",
-        audience: "Eight(8) Weeks, 24 Live Sessions, 8 Tasks & 1 Capstone Project.", // DRAFT: edit to match the real program
+        audience: "Eight(8) Modules, 24 Live Sessions, 8 Tasks & 1 Capstone Project.", // DRAFT: edit to match the real program
         covers: ["Text & Language Fundamentals", "Classical NLP Techniques & Pipelines", "Transformers & LLM-Powered Applications", "NLP Portfolio Project & Skill Monetisation"],
         priceLabel: "--", // TODO: add price
         ctaText: "Register →",
@@ -106,7 +106,7 @@ const PROGRAMS = [
         img: "assets/prog-aml.jpg",
         rot: "rot--4",
         description: "A practical program for building machine learning models that solve real problems — preparing data, training and evaluating models, and deploying them so they actually get used.",
-        audience: "Eight(8) Weeks, 24 Live Sessions, 8 Tasks & 1 Capstone Project.", // DRAFT: edit to match the real program
+        audience: "Eight(8) Modules, 24 Live Sessions, 8 Tasks & 1 Capstone Project.", // DRAFT: edit to match the real program
         covers: ["Core Machine Learning Algorithms", "Feature Engineering & Data Preparation", "Model Evaluation, Tuning & Interpretation", "Model Deployment & Skill Monetisation"],
         priceLabel: "--", // TODO: add price
         ctaText: "Register →",
@@ -123,7 +123,7 @@ const PROGRAMS = [
         img: "assets/prog-ds.jpeg",
         rot: "rot--2",
         description: "An end-to-end data science program — from wrangling and exploring data to statistical modelling, visualisation and communicating insights that drive decisions.",
-        audience: "Eight(8) Weeks, 24 Live Sessions, 8 Tasks & 1 Capstone Project.", // DRAFT: edit to match the real program
+        audience: "Eight(8) Modules, 24 Live Sessions, 8 Tasks & 1 Capstone Project.", // DRAFT: edit to match the real program
         covers: ["Python & SQL for Data Work", "Statistics, Modelling & Prediction", "Data Visualisation & Storytelling", "Data Science Portfolio & Skill Monetisation"],
         priceLabel: "--", // TODO: add price
         ctaText: "Register →",
@@ -140,7 +140,7 @@ const PROGRAMS = [
         img: "assets/prog-bi.jpeg",
         rot: "rot--3",
         description: "A hands-on program for turning business data into dashboards, KPIs and reports that leaders actually use — from defining the right metrics to building decision-ready BI solutions.",
-        audience: "Six(6) Weeks, 18 Live Sessions, 6 Tasks & 1 Capstone Project.", // DRAFT: edit to match the real program
+        audience: "Six(6) Modules, 18 Live Sessions, 6 Tasks & 1 Capstone Project.", // DRAFT: edit to match the real program
         covers: ["Business Data Foundations & KPI Design", "Data Modelling, SQL & Spreadsheet Analytics", "Dashboard Design & Data Visualisation", "BI Portfolio & Skill Monetisation"],
         priceLabel: "--", // TODO: add price
         ctaText: "Register →",
@@ -157,7 +157,7 @@ const PROGRAMS = [
         img: "assets/prog-sdd.jpg",
         rot: "rot--5",
         description: "A full program for learning how to design, build and ship real software — from programming foundations and architecture to full-stack development, deployment and maintenance.",
-        audience: "Twelve(12) Weeks, 36 Live Sessions, 12 Tasks & 1 Capstone Project.", // DRAFT: edit to match the real program
+        audience: "Twelve(12) Modules, 36 Live Sessions, 12 Tasks & 1 Capstone Project.", // DRAFT: edit to match the real program
         covers: ["Programming Foundations & Problem Solving", "Software Architecture & System Design", "Full-Stack Application Development", "Deployment, Testing & Software Career Launch"],
         priceLabel: "--", // TODO: add price
         ctaText: "Register →",
@@ -175,7 +175,7 @@ const PROGRAMS = [
         img: "assets/AppliedAI.jpeg",
         rot: "rot--2",
         description: "A hands-on program for learning how to use AI tools, build AI-powered workflows, automate tasks and apply AI to real-world professional and business problems..",
-        audience: "Four(4) Weeks, 12 Live Sessions, 4 Tasks and 1 Capstone Project.", // DRAFT: edit to match the real program
+        audience: "Four(4) Modules, 12 Live Sessions, 4 Tasks and 1 Capstone Project.", // DRAFT: edit to match the real program
         covers: ["AI Foundation & Prompt Mastery", "AI Tools Mastery & Application", "AI Workflow & Integration", "AI Skills Monetisation & Distribution"],
         priceLabel: "--",
         ctaText: "Register →",
@@ -193,7 +193,7 @@ const PROGRAMS = [
         img: "assets/zerops.jpeg",
         rot: "rot--3",
         description: "An idea validation and startup launch program for founders and indie hackers building real businesses from scratch. You don't just learn here — you EXECUTE.",
-        audience: "8 Weeks, 16 Live Sessions, 4 Tasks & 1 Product.", // DRAFT: edit to match the real program
+        audience: "8 Modules, 16 Live Sessions, 4 Tasks & 1 Product.", // DRAFT: edit to match the real program
         covers: ["Idea Validation", "Business Model Development & Market Discovery", "MVP Design & Building", "Launch, Distribution & Monetization"],
         priceLabel: "--",
         ctaText: "Register →",
@@ -210,7 +210,7 @@ const PROGRAMS = [
         img: "assets/prog-market.svg", // DRAFT placeholder poster - replace with your own
         rot: "rot--1",
         description: "A practical program for finding, reaching and winning customers — from market research and positioning to sales, partnerships and a growth plan you can act on.",
-        audience: "Six(6) Weeks, 18 Live Sessions, 6 Tasks & 1 Capstone Project.", // DRAFT: edit to match the real program
+        audience: "Six(6) Modules, 18 Live Sessions, 6 Tasks & 1 Capstone Project.", // DRAFT: edit to match the real program
         covers: ["Market Research & Customer Discovery", "Positioning, Pricing & Value Proposition", "Sales, Partnerships & Distribution", "Growth Strategy & Business Development Plan"],
         priceLabel: "--",
         ctaText: "Register →",
@@ -229,7 +229,7 @@ const PROGRAMS = [
         img: "assets/prog-culture.svg", // DRAFT placeholder poster - replace with your own
         rot: "rot--2",
         description: "A facilitated program that helps organisations define, build and sustain a healthy, high-performing culture — from shared values and ways of working to feedback habits that stick.",
-        audience: "Tailored to your team — typically 4 weeks of facilitated sessions.", // DRAFT: edit to match the real program
+        audience: "Tailored to your team — typically 4 modules of facilitated sessions.", // DRAFT: edit to match the real program
         covers: ["Culture Assessment & Diagnosis", "Values, Behaviours & Ways of Working", "Feedback, Communication & Collaboration", "Culture Rollout & Sustainability Plan"],
         priceLabel: "Custom",
         ctaText: "Request a Proposal →",
@@ -246,7 +246,7 @@ const PROGRAMS = [
         img: "assets/prog-leadership.svg", // DRAFT placeholder poster - replace with your own
         rot: "rot--3",
         description: "A leadership program for managers and executives on setting direction, making sound decisions, aligning teams and leading change through to results.",
-        audience: "Tailored to your team — typically 6 weeks of facilitated sessions.", // DRAFT: edit to match the real program
+        audience: "Tailored to your team — typically 6 modules of facilitated sessions.", // DRAFT: edit to match the real program
         covers: ["Strategic Thinking & Decision-Making", "Leading Teams & Managing Performance", "Change Leadership & Stakeholder Alignment", "Execution, Accountability & Measuring Results"],
         priceLabel: "Custom",
         ctaText: "Request a Proposal →",

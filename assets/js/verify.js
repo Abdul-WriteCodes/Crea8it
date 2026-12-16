@@ -139,7 +139,7 @@
         // Details ("Issued by" is already in the header and status, so it is not repeated)
         var grid = el("div", "vc-grid");
         cell(grid, "Date issued", fmtDate(c.issued_at));
-        if (c.duration_weeks) cell(grid, "Duration", c.duration_weeks + " weeks");
+        if (c.duration_weeks) cell(grid, "Modules", String(c.duration_weeks));
         if (c.cohort_label) cell(grid, "Cohort", c.cohort_label);
         var org = (c.org_name || "").trim();
         if (org && OWN_ORGS.indexOf(org.toLowerCase()) === -1) cell(grid, "Delivered by", org);
